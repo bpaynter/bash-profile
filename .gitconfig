@@ -1,0 +1,6 @@
+[core]
+	sshCommand = ssh -i /home/$(logname)/.ssh/cluster -F /dev/null
+	editor = micro
+[user]
+	name = Brad Paynter
+	email = bpaynter@uco.edu

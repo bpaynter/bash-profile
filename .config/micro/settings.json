@@ -1,0 +1,9 @@
+{
+    "clipboard": "terminal",
+    "colorcolumn": 80,
+    "diffgutter": true,
+    "hltaberrors": true,
+    "infobar": true,
+    "scrollbar": true,
+    "tabstospaces": true,
+}
